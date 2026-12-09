@@ -1,8 +1,9 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { mockArticles } from "../../data/mockArticles";
 
-export default async function ArticlePage({ params }) {
-  const { slug } = await params;
+async function ArticleContent({ paramsPromise }) {
+  const { slug } = await paramsPromise;
   const article = mockArticles.find((a) => a.slug === slug);
 
   if (!article) {
@@ -22,5 +23,13 @@ export default async function ArticlePage({ params }) {
       <h1 style={{ fontSize: "32px", margin: "10px 0 20px" }}>{article.title}</h1>
       <p style={{ fontSize: "18px", lineHeight: "1.7", color: "#222" }}>{article.content}</p>
     </main>
+  );
+}
+
+export default function ArticlePage({ params }) {
+  return (
+    <Suspense fallback={<div style={{ padding: "40px", fontFamily: "sans-serif" }}>Loading article...</div>}>
+      <ArticleContent paramsPromise={params} />
+    </Suspense>
   );
 }
