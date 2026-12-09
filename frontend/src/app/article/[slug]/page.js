@@ -3,8 +3,11 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import { mockArticles } from "../../data/mockArticles";
 
+export const dynamic = "force-dynamic";
+
 export default function ArticlePage() {
-  const { slug } = useParams();
+  const params = useParams();
+  const slug = params?.slug;
   const article = mockArticles.find((a) => a.slug === slug);
 
   if (!article) {
