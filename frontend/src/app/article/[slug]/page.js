@@ -1,13 +1,8 @@
-"use client";
-import { useParams } from "next/navigation";
 import Link from "next/link";
 import { mockArticles } from "../../data/mockArticles";
 
-export const dynamic = "force-dynamic";
-
-export default function ArticlePage() {
-  const params = useParams();
-  const slug = params?.slug;
+export default async function ArticlePage({ params }) {
+  const { slug } = await params;
   const article = mockArticles.find((a) => a.slug === slug);
 
   if (!article) {
