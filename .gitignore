@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+.next/
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+.pytest_cache/
+# cSpell:ignore mypy adminsdk fbsvc
+.mypy_cache/
+.ruff_cache/
+firebase-service-account.json
+matsa-news-c6f15-firebase-adminsdk-fbsvc-db02a5ecda.json
+.vscode/
