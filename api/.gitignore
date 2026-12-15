@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing and cache
+.pytest_cache/
+.ruff_cache/
+# cspell:ignore mypy adminsdk
+.mypy_cache/
+
+# Firebase credentials
+firebase-service-account.json
+*-firebase-adminsdk-*.json
+
+# Node
+node_modules/
+.next/
