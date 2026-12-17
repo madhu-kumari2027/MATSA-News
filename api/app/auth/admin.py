@@ -32,6 +32,15 @@ def require_admin(
         if item.strip()
     }
 
+    print(
+        "ADMIN CHECK:",
+        {
+            "token_email_present": bool(email),
+            "email_allowed": email in allowed_emails,
+            "allowed_email_count": len(allowed_emails),
+        },
+    )
+
     if email not in allowed_emails:
         raise HTTPException(status.HTTP_403_FORBIDDEN, "This account is not the editor")
     return claims
