@@ -47,4 +47,11 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
-    return Settings()
+    settings = Settings()
+    print(
+        "OPENROUTER_API_KEY loaded:",
+        bool(settings.openrouter_api_key),
+        "Length:",
+        len(settings.openrouter_api_key),
+    )
+    return settings
