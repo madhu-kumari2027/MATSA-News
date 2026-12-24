@@ -513,7 +513,7 @@ The deployment includes:
 
 ## 16. License
 
-License to be decided.
+No open-source license has been selected yet. Until a `LICENSE` file is added by the maintainers, all rights are reserved. Please do not assume permission to copy, modify, or redistribute this project.
 
 ---
 
