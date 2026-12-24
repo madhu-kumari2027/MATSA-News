@@ -30,7 +30,7 @@ The application includes:
 | Component      | Platform                 | Status     |
 | -------------- | ------------------------ | ---------- |
 | Frontend       | Vercel                   | Live       |
-| Backend        | Render                   | Pending    |
+| Backend        | Render                   | Live       |
 | Database       | Firebase Cloud Firestore | Configured |
 | Authentication | Firebase Authentication  | Configured |
 
@@ -52,7 +52,7 @@ The application includes:
 | AI Model Provider  | OpenRouter               |
 | Web Research       | Tavily                   |
 | Frontend Hosting   | Vercel                   |
-| Backend Hosting    | Render (Pending)         |
+| Backend Hosting    | Render                   |
 | Version Control    | Git and GitHub           |
 
 ---
@@ -458,49 +458,52 @@ The frontend uses Firebase Authentication and communicates with the backend thro
 
 ### Backend — Render
 
-**Status: Pending**
+**Status: Live**
 
-The FastAPI backend is prepared for Render deployment.
+The FastAPI backend is successfully deployed on Render and connected to the Vercel frontend.
 
-The deployment process will include:
+**Production Backend URL:** https://matsa-news.onrender.com
 
-1. Connecting the GitHub repository to Render.
-2. Configuring the backend service using `render.yaml`.
-3. Setting the required environment variables.
-4. Deploying the FastAPI application.
-5. Verifying the public API and health endpoint.
-6. Checking Firebase and Firestore connectivity.
-7. Connecting the live frontend to the deployed backend.
+**Health Check:** https://matsa-news.onrender.com/health
 
-Production backend deployment has not yet been verified.
+**API Documentation:** https://matsa-news.onrender.com/docs
+
+The deployment includes:
+
+- FastAPI backend hosted on Render.
+- Firebase Cloud Firestore integration.
+- Firebase Authentication token verification.
+- OpenRouter integration for AI article generation.
+- Tavily integration for web research.
+- Production API connected to the Vercel frontend.
 
 ---
 
 ## 14. Current Project Status
 
-| Component                  | Status         |
-| -------------------------- | -------------- |
-| Next.js frontend           | Developed      |
-| Public homepage            | Implemented    |
-| Article detail pages       | Implemented    |
-| Firebase Authentication    | Implemented    |
-| Admin dashboard            | Implemented    |
-| FastAPI backend            | Implemented    |
-| Firestore integration      | Implemented    |
-| AI research workflow       | Implemented    |
-| AI article generation      | Tested locally |
-| Article management         | Implemented    |
-| Backend automated tests    | Passed locally |
-| Frontend production build  | Passed locally |
-| Vercel frontend deployment | Live           |
-| Render backend deployment  | Pending        |
+| Component                  | Status      |
+| -------------------------- | ----------- |
+| Next.js frontend           | Developed   |
+| Public homepage            | Implemented |
+| Article detail pages       | Implemented |
+| Firebase Authentication    | Implemented |
+| Admin dashboard            | Implemented |
+| FastAPI backend            | Implemented |
+| Firestore integration      | Implemented |
+| AI research workflow       | Implemented |
+| AI article generation      | Implemented |
+| Article management         | Implemented |
+| Backend automated tests    | Passed      |
+| Frontend production build  | Passed      |
+| Vercel frontend deployment | Live        |
+| Render backend deployment  | Live        |
 
 ---
 
 ## 15. Future Improvements
 
-- Complete production backend deployment.
-- Verify production API integration.
+- Improve production backend reliability and monitoring.
+- Improve production API integration and error handling.
 - Improve AI research and article quality.
 - Expand automated test coverage.
 - Improve performance and reliability.
